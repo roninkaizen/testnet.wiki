@@ -1,6 +1,6 @@
 at this moment two good working solutions for access to the goerli testnet in conjunction with parity-ethereum exist.
 
-Source : https://github.com/thefallentree/parity-ethereum/tree/clique
+Source : https://github.com/goerli/parity-goerli
 
 important for me was not to clone the git into local filestructures <BR>
 but to download a zip as certain "release" version which works fine at the moment.
@@ -38,9 +38,5 @@ which is an actual implementation of clique.
 now, standing with a blinking coursor in that directory
 just a <BR><BR>"cargo build --release" <BR><BR>is to be typed.
 <BR>
-
-partly build logs are available- <BR>
-the fallentree-build-log
-https://gist.github.com/roninkaizen/08be57f6680d79a34d0750cc96da7f09<BR><BR>
 
 Afterwards as anything runs fine, you have a binary named parity within the /target/release subfolder tree, [which is fine](https://github.com/roninkaizen/testnet/wiki/now-to-start-the-node-with-goerli-enabled)
