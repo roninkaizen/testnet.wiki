@@ -40,6 +40,6 @@ mine was named for absolute clearness that this is the goerli-dev-bin, as "parit
 which is an actual implementation of clique.
 <BR>
 now, standing with a blinking coursor in that directory
-just a <BR><BR>"cargo build --release" is to be typed.
-
+just a <BR><BR>"cargo build --release" <BR><BR>is to be typed.
+<BR>
 Afterwards as anything runs fine, you have a binary named parity within the /target/release subfolder tree, [which is fine](https://github.com/roninkaizen/testnet/wiki/now-to-start-the-node-with-goerli-enabled)
