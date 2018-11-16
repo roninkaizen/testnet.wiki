@@ -42,4 +42,12 @@ which is an actual implementation of clique.
 now, standing with a blinking coursor in that directory
 just a <BR><BR>"cargo build --release" <BR><BR>is to be typed.
 <BR>
+
+both build logs are available- <BR>
+the jwasinger-build-log
+https://gist.github.com/roninkaizen/8eeb8569d5f040f36ab6b3c2fbb0d407
+<BR><BR>
+
+the fallentree-build-log
+https://gist.github.com/roninkaizen/08be57f6680d79a34d0750cc96da7f09<BR><BR>
 Afterwards as anything runs fine, you have a binary named parity within the /target/release subfolder tree, [which is fine](https://github.com/roninkaizen/testnet/wiki/now-to-start-the-node-with-goerli-enabled)
