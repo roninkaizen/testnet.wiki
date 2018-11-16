@@ -15,7 +15,7 @@ Pantheon (java-based)
 <BR>
 Nethermind (dotnet-based)
 
-Essential Information
+essential Information
 basic source of this is the goerli-testnet page <BR>
 at https://github.com/goerli/testnet.
 <BR><BR><BR>
