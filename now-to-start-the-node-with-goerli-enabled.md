@@ -5,7 +5,7 @@ with the goerli-testnet to find out what you want to test for yourself.
 this is also to be done from the target/release directory
 
 e.g. 
-ubuntu@ubu1:~/parity-ethereum-clique/target/release$
+ubuntu@ubu1:~/parity-ethereum-clique/target/release$<BR>
 ./parity
 which would not bring too much- never tried to watch what might happen
 
@@ -23,9 +23,10 @@ combined with the "fresh compiled" binary the command to start it (hopefully) su
 
 ./parity --base-path /tmp/goerli/parity --chain goerli.json --reserved-peers bootnodes.txt
 
-the command means that you have to wget both mentioned files into the /release folder and
-check if they are existent and readable for parity "itself"-
+the command means that you have to downloaded (curl/wget/whatever) both above mentioned files into the /release folder and
+check if they are existent and readable for parity "itself"-<BR>
 otherwise errors might be thrown, which not belong to parity but but location of the files.
 pressing enter
 afterwards- it starts
+<BR>
 within less than 6 hours on a standard notebook ;-) nice work guys!
