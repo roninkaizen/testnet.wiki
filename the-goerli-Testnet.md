@@ -4,9 +4,13 @@ and ronin-kaizen
 
 tested geth and parity various times, kept on track with parity-ethereum-clique"fallentree" variant at the moment.
 Knowing about implementations named
+<BR>
 Go-Ethereum (go-based)
+<BR>
 Parity-Ethereum (WIP) (rust-based)
+<BR>
 Pantheon (java-based)
+<BR>
 Nethermind (dotnet-based)
 
 Essential Information
