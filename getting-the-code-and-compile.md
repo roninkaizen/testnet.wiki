@@ -9,7 +9,7 @@ Once downloaded or cloned the compilation process is about to follow.
 To cut a long story short-
 i work with ubuntu therefore the dev-env for me are quite easy-
 <BR>
-first to install rust with 
+first to install rust with <BR><BR>
 curl https://sh.rustup.rs -sSf | sh<BR><BR>
 if needed add an sudo in front of the command and do as told, as understand or as written "there"-
 <BR>This curl command has to be filled into the terminal on the host.
