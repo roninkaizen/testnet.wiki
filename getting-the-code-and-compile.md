@@ -5,9 +5,6 @@ Source : https://github.com/goerli/parity-goerli
 important for me was not to clone the git into local filestructures <BR>
 but to download a zip as certain "release" version which works fine at the moment.
 
-although having both versions i always start wie fallentrees version,
-it was the first one which worked for me in a serious way without any longer interruptions.
-
 Once downloaded or cloned the compilation process is about to follow.
 To cut a long story short-
 i work with ubuntu therefore the dev-env for me are quite easy-
