@@ -6,7 +6,8 @@ and
 
 Source B: https://github.com/thefallentree/parity-ethereum/tree/clique
 
-important for me was not to clone the git into local filestructures but to download a zip as certain "release" version which works fine at the moment.
+important for me was not to clone the git into local filestructures <BR>
+but to download a zip as certain "release" version which works fine at the moment.
 
 although having both versions i always start wie fallentrees version,
 it was the first one which worked for me in a serious way without any longer interruptions.
