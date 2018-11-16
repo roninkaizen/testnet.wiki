@@ -3,6 +3,7 @@ one by one-with parity-ethereum-clique
 and ronin-kaizen
 
 tested geth and parity various times, kept on track with parity-ethereum-clique"fallentree" variant at the moment.
+<BR>
 Knowing about implementations named
 <BR>
 Go-Ethereum (go-based)
