@@ -20,4 +20,4 @@ basic source of this is the goerli-testnet page <BR>
 at https://github.com/goerli/testnet.
 <BR><BR><BR>
 
-i shorted everything to the essential to get, install needed pakets get the code and [compile first](https://github.com/roninkaizen/testnet/wiki/getting-the-code-and-compile)
+i shorted everything for usage with parity to the essential to get, install needed pakets get the code and [compile first](https://github.com/roninkaizen/testnet/wiki/getting-the-code-and-compile)
