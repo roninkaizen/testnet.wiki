@@ -1,4 +1,4 @@
-with the binary compiled just a [---](https://github.com/roninkaizen/testnet/wiki/getting-the-code-and-compile), you might like to 
+with the binary compiled just a [minute ago](https://github.com/roninkaizen/testnet/wiki/getting-the-code-and-compile), you might like to 
 start the fresh compiled parity-clique-version
 with the goerli-testnet to find out what you want to test for yourself.
 
