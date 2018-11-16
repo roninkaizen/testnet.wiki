@@ -41,4 +41,4 @@ which is an actual implementation of clique.
 now, standing with a blinking coursor in that directory
 just a "cargo build --release" is to be typed.
 
-Afterwards as anything runs fine, you have a binary named parity within the /target/release subfolder tree, which is fine.
+Afterwards as anything runs fine, you have a binary named parity within the /target/release subfolder tree, [which is fine](https://github.com/roninkaizen/testnet/wiki/now-to-start-the-node-with-goerli-enabled)
