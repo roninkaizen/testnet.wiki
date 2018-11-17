@@ -26,7 +26,8 @@ combined with the "[fresh compiled](https://gist.github.com/roninkaizen/c262b13d
 the command means that you have to downloaded (curl/wget/whatever) both above mentioned files into the /release folder and
 check if they are existent and readable for parity "itself"-<BR>
 otherwise errors might be thrown, which not belong to parity but but location of the files.
-pressing enter
-afterwards- it starts
-<BR>
-within less than 6 hours on a standard notebook ;-) nice work guys!
+<BR>pressing enter afterwards- it starts
+<BR><BR>
+within less than 6 hours builded and startable on an outdated standard (64bit) notebook ;-)
+<BR><BR><BR><BR>
+very nice work guys, thanks a lot for providing the code to test!
