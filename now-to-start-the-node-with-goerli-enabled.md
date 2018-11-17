@@ -19,7 +19,7 @@ and the bootnodes
 available only here:
 https://github.com/goerli/testnet/blob/master/bootnodes.txt
 
-combined with the "fresh compiled" binary the command to start it (hopefully) successful is
+combined with the "[fresh compiled](https://gist.github.com/roninkaizen/c262b13d34a9088cb82f36229b5c5d51)" binary the command to start it (hopefully) successful is
 
 ./parity --base-path /tmp/goerli/parity --chain goerli.json --reserved-peers bootnodes.txt
 
