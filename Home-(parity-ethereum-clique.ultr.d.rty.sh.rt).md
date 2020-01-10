@@ -11,7 +11,7 @@ Go-Ethereum (go-based)
 <BR>
 Parity-Ethereum (WIP) ([rust-based](https://github.com/roninkaizen/testnet/wiki/getting-the-code-and-compile))
 <BR>
-Pantheon (java-based)
+besu (java-based)
 <BR>
 Nethermind (dotnet-based)
 
