@@ -12,7 +12,7 @@ i work with ubuntu therefore the dev-env for me are quite easy-
 first to install rust with <BR><BR>
 curl https://sh.rustup.rs -sSf | sh<BR><BR>
 if needed add an sudo in front of the command and do as told, as understand or as written "there"-
-<BR>This curl command has to be filled into the terminal on the host.
+<BR>This curl command has to typed into the terminal on the host.
 Afterwards some "installation successful" with a version number,
 this should be at least rust1.30 or higher-
 otherwise the compiler threw errors at my tests-
